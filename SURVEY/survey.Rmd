@@ -1,0 +1,164 @@
+---
+title: "Marine Plastic Pollution Survey"
+subtitle: "U.S. Affiliated Pacific Islands (USAPI)"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+    number_sections: false
+    theme: readable
+    df_print: paged
+  pdf_document:
+    toc: true
+    number_sections: false
+  word_document:
+    toc: true
+---
+
+# About This Survey
+
+The information collected through this survey will be analyzed and may be published in a scientific journal. Our goal is to better understand local perspectives on marine plastic pollution and to help generate greater awareness, interest, and support for addressing this issue across Pacific Island nations.
+
+If you are unsure how to answer a question, you may leave it blank or answer to the best of your knowledge. Participation is voluntary, and all responses will remain completely anonymous.
+
+# Definitions
+
+- **Foreign plastic pollution:** Plastic debris that originates outside the local area and is transported to coastlines by ocean currents, waves, or wind.
+
+- **Local plastic pollution:** Plastic debris generated within the local area, such as litter or improperly managed waste.
+
+- **Abandoned, lost, or discarded fishing gear:** Commercial or recreational fishing equipment that has been lost, abandoned, or intentionally discarded in the marine environment. This includes nets, fishing lines, ropes, traps, pots, and floats that are no longer under a fisher's control.
+
+- **Microplastics:** Plastic particles smaller than 5 mm in size, which are often not visible to the naked eye.
+
+- **Macroplastics:** Plastic items or fragments larger than 5 mm in size, which are generally visible to the naked eye.
+
+---
+
+# Survey Questions
+
+## 1. Which Pacific Island nation do you primarily work in?
+
+1. American Samoa
+2. Commonwealth of the Northern Mariana Islands
+3. Guam
+4. Federated States of Micronesia
+5. Republic of the Marshall Islands
+6. Palau
+
+## 2. Which sector do you represent?
+
+1. Government
+2. NGO
+3. Private
+4. Academic/research
+5. Community organization
+
+## 3. In your community or region, how severe is marine plastic pollution compared to other environmental issues?
+
+1. The most pressing environmental concern
+2. A major issue but not the top priority
+3. A moderate concern
+4. A minor concern
+5. Not currently a concern
+
+## 4. Which types of marine plastic pollution are most significant in your area?
+
+*Rank most to least.*
+
+1. Abandoned/derelict fishing gear
+2. Single-use plastics (bags, bottles, food containers)
+3. Microplastics or macroplastic fragments
+4. Hazardous materials
+
+## 5. Which sources of marine plastic pollution are the most significant in your area?
+
+*Select up to 3.*
+
+1. Foreign debris - fishing gear
+2. Foreign debris - single-use plastics and microplastics
+3. Locally sourced - illegal dumping/littering
+4. Locally sourced - stormwater/urban runoff
+5. Locally sourced - improper solid waste management (trash blowing out of trashcans or landfill)
+6. Locally sourced - natural disasters
+7. Locally sourced - abandoned derelict vessels
+
+## 6. Which impacts of marine plastic pollution are of the greatest concern in your community?
+
+*Select up to 3.*
+
+1. Wildlife entanglement and ingestion
+2. Human health risks
+3. Food security/threats to fisheries
+4. Economic impacts (tourism, maritime industry)
+5. Damage to Indigenous and cultural practices
+6. Environmental degradation
+7. Other (write in)
+
+## 7. Rank the highest to lowest priority concerns in your area that are contributing to marine plastic pollution.
+
+1. Transboundary plastic pollution
+2. Solid waste management
+3. Public awareness
+4. Availability of single-use plastics (and limited alternative options)
+5. Limitations in regulations and/or enforcement
+
+## 8. What are the biggest barriers to effective solid waste management in your area?
+
+*Select up to 3.*
+
+1. Limited landfill capacity
+2. High cost of waste transportation or collection services
+3. Inaccessibility of proper disposal sites for rural/outer island communities
+4. Lack of funding
+5. Insufficient enforcement of existing regulations to prevent illegal dumping
+6. Limited availability of sustainable alternatives
+7. Low community awareness
+8. Political or institutional barriers
+
+## 9. Which infrastructure improvements would most reduce plastic pollution in your area?
+
+*Select up to 3.*
+
+1. More affordable waste collection options
+2. Improved landfill or transfer station capacity
+3. Increased/improved trash collection services
+4. Recycling or materials recovery facilities
+5. Composting programs for organic waste
+6. Community reuse programs (e.g. take-out containers)
+
+## 10. Where do you think change is most needed to have the greatest impact for your island?
+
+*Rank with 1 being most needed.*
+
+1. International level - global treaties and trade policy
+2. National level - legislation and enforcement
+3. Community/local level - behavior change and local programs
+4. Private sector - industry responsibility and sustainable packaging
+
+## 11. How well do you feel Pacific Island community voices are currently represented in regional and international discussions about marine plastic pollution?
+
+1. Very well represented
+2. Somewhat represented
+3. Poorly represented
+4. Not represented at all
+
+## 12. Are there locally-led initiatives or traditional practices in your community that you believe could be better supported or scaled up to address plastic pollution?
+
+*Short answer.*
+
+---
+
+## 13. What is the biggest gap in resources, capacity, or support that prevents your organization or community from more effectively addressing marine plastic pollution?
+
+*Short answer.*
+
+---
+
+## 14. In your experience, what is the single most important action that has been taken to reduce marine plastic pollution on your island?
+
+*Short answer.*
+
+---
+
